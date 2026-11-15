@@ -1,0 +1,58 @@
+Guide
+Bash completions 
+Git
+Base devel
+Xdg user dirs
+Micro
+openssh
+Curl
+Wget
+Python gobject
+Papirus
+Jetbrains
+Geoclue
+
+Mesa
+Vulkan intel
+Intel media driver
+Vulkan tools
+
+Hyprland
+Kitty
+Hyprpolkitagent
+Hyprshutdown
+Xdg utils
+Xdg desktop portal 
+Xdg desktop portal gtk
+Xdg desktop portal hyprland
+Qt5 wayland
+Qt6 wayland
+
+Gnome themes extra
+Breeze
+
+Waybar
+Mako
+Nautilus
+Rofi
+Wl clipboard
+Cliphist
+Awww
+Grim
+Slurp
+Swappy
+Fastfetch
+Gvfs
+Mpd
+Mpv
+Libnotify
+Hyprpicker
+Brighnessctl
+Kate
+Pavucontrol
+Blueman
+Hyprqt6engine
+7zip
+Gnome keyring
+Libsecret
+Btop
