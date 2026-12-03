@@ -1,0 +1,155 @@
+{
+    "activeWindow": {
+        "displayMode": "title",
+        "fontSize": 15,
+        "hideWhenEmpty": false,
+        "maxWidth": 600,
+        "showContainer": false,
+        "showIcon": true,
+        "useMonoFont": true
+    },
+    "appearance": {
+        "animationsEnabled": true,
+        "blurEnabled": false,
+        "blurPasses": 2,
+        "blurSize": 3,
+        "borderSize": 6,
+        "frameOpacity": 1,
+        "innerBorderEnabled": false,
+        "innerBorderOpacity": 0.85,
+        "syncHyprlandBorders": true,
+        "syncKittyTheme": true,
+        "windowOpacity": 1
+    },
+    "battery": {
+        "fontSize": 15,
+        "lowThreshold": 30,
+        "showContainer": false,
+        "showPercentage": true
+    },
+    "brightness": {
+        "fontSize": 15,
+        "minBrightness": 5,
+        "scrollStep": 5,
+        "scrollToAdjust": true,
+        "showContainer": false,
+        "showPercentage": true
+    },
+    "clock": {
+        "dateFormat": "short",
+        "fontSize": 14,
+        "showContainer": false,
+        "showSeconds": false,
+        "use24Hour": false,
+        "useMonoFont": true
+    },
+    "dashboard": {
+        "asciiAnim": "sakura",
+        "asciiOpacity": 0.45,
+        "clockMono": true,
+        "clockSize": 52,
+        "greetingStyle": "time",
+        "hoverEffects": true,
+        "showAudioCard": true,
+        "showBattery": true,
+        "showBrightnessCard": true,
+        "showCalendarCard": true,
+        "showDate": true,
+        "showGreeting": true,
+        "showMediaCard": true,
+        "showPowerProfile": true,
+        "showSeconds": true,
+        "showSettingsButton": true,
+        "showSystemCard": true,
+        "showThemeChip": true,
+        "showUptime": true
+    },
+    "frame": {
+        "bottomThickness": 10,
+        "filletRadius": 32,
+        "sideThickness": 10,
+        "topThickness": 40
+    },
+    "launcher": {
+        "animationStyle": "spring",
+        "clearQueryOnClose": true,
+        "cornerRadius": 32,
+        "gridColumns": 5,
+        "iconSize": 32,
+        "layout": "list",
+        "maxHeight": 340,
+        "opacity": 1,
+        "position": "center",
+        "prioritizeFrequent": true,
+        "showActions": true,
+        "showDescriptions": true,
+        "showIcons": true,
+        "showPinnedSection": true,
+        "width": 540
+    },
+    "mako": {
+        "anchor": "bottom-center",
+        "borderRadius": 24,
+        "defaultTimeout": 5000,
+        "enabled": true,
+        "fontSize": 16,
+        "height": 140,
+        "margin": 8,
+        "markup": true,
+        "maxVisible": 5,
+        "opacity": 1,
+        "outerMargin": 14,
+        "padding": 14,
+        "showIcons": true,
+        "sortOrder": "-time",
+        "width": 340
+    },
+    "osd": {
+        "animationStyle": "spring",
+        "cornerRadius": 28,
+        "edgeMargin": 44,
+        "enabled": true,
+        "opacity": 1,
+        "position": "bottom",
+        "scale": 1.35,
+        "showBrightness": true,
+        "showIcon": true,
+        "showLabel": false,
+        "showPercentage": false,
+        "showVolume": true,
+        "style": "ring",
+        "timeoutMs": 1800
+    },
+    "systemTray": {
+        "enabled": true,
+        "iconSize": 22,
+        "showContainer": false,
+        "showPassive": false,
+        "spacing": 6
+    },
+    "theme": {
+        "presetId": "tokyo-midnight"
+    },
+    "volume": {
+        "allowBoost": false,
+        "clickToMute": true,
+        "fontSize": 15,
+        "scrollStep": 5,
+        "scrollToAdjust": true,
+        "showContainer": false,
+        "showPercentage": true
+    },
+    "workspaces": {
+        "activeScale": 1.65,
+        "fixedCount": 5,
+        "itemSize": 32,
+        "labelType": "none",
+        "mode": "dynamic",
+        "scrollToSwitch": true,
+        "showContainer": false,
+        "showOccupiedDot": false,
+        "showSpecial": false,
+        "spacing": 5,
+        "style": "pills"
+    }
+}

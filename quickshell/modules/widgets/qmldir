@@ -1,0 +1,8 @@
+module widgets
+Workspaces 1.0 Workspaces.qml
+Clock 1.0 Clock.qml
+ActiveWindow 1.0 ActiveWindow.qml
+Volume 1.0 Volume.qml
+Brightness 1.0 Brightness.qml
+Battery 1.0 Battery.qml
+SystemTray 1.0 SystemTray.qml

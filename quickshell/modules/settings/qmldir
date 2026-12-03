@@ -1,0 +1,3 @@
+module settings
+SettingsWindow 1.0 SettingsWindow.qml
+SidebarNav 1.0 SidebarNav.qml

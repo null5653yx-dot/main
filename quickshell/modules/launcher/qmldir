@@ -1,0 +1,3 @@
+module launcher
+LauncherWindow 1.0 LauncherWindow.qml
+LauncherActionMenu 1.0 LauncherActionMenu.qml

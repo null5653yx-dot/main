@@ -1,0 +1,12 @@
+module core
+singleton Config 1.0 Config.qml
+singleton ThemePresets 1.0 ThemePresets.qml
+singleton Theme 1.0 Theme.qml
+singleton ShellState 1.0 ShellState.qml
+singleton HyprlandBridge 1.0 HyprlandBridge.qml
+singleton AudioService 1.0 AudioService.qml
+singleton BrightnessService 1.0 BrightnessService.qml
+singleton MakoService 1.0 MakoService.qml
+singleton KittyService 1.0 KittyService.qml
+singleton LauncherService 1.0 LauncherService.qml
+Ipc 1.0 Ipc.qml

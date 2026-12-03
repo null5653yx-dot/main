@@ -1,0 +1,5 @@
+module frame
+ScreenFrame 1.0 ScreenFrame.qml
+EdgeReservation 1.0 EdgeReservation.qml
+FrameRegion 1.0 FrameRegion.qml
+TopBarContent 1.0 TopBarContent.qml
